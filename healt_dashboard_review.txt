@@ -1,0 +1,92 @@
+=== Original Post ===
+
+Recently added to my analytics portfolio: Canadian Hospital & Childbirth Dashboard
+
+I came across a publicly available dataset from the Canadian Institute for Health Information (CIHI) and decided to build something with it. The goal was simple: take raw Excel data and turn it into something visual and meaningful.
+
+Using Python to clean and transform the data and Power BI to build the dashboard, I put together three visuals covering national hospitalization trends over the past five years, the top inpatient diagnoses by province, and newborn volumes across Canada.
+
+A few things that stood out: childbirth dominates inpatient hospitalizations nationally by a significant margin. Hospitalization rates climbed sharply coming out of the pandemic before levelling off in recent years.
+
+This sits at the intersection of my analytics background and the data skills I have been actively building. More projects to come.
+
+Tools: Python (pandas) | Power BI | CIHI Open Data Data source: Canadian Institute for Health Information (CIHI) - cihi.ca
+
+=== Review Results ===
+
+# LinkedIn Post Review
+
+---
+
+## 1. ENGAGEMENT POTENTIAL
+
+**Hook:** The opening line is weak. "Recently added to my analytics portfolio" is descriptive but doesn't create curiosity or stop the scroll. It tells us what you did rather than why we should care. A stronger hook would lead with the surprising insight (childbirth dominating hospitalizations) or a question that piques curiosity.
+
+**Structure:** The post follows a logical flow — context → process → insights → reflection. This is solid, but it reads more like a project README than a story. There's no tension, surprise moment, or narrative arc to pull the reader through.
+
+**Call to Action:** "More projects to come" is a statement, not an invitation. It closes the post without opening a conversation. You're leaving engagement on the table.
+
+**Engagement Likelihood:** Moderate for likes from your existing network, low for comments or shares. There's nothing that prompts someone to respond or tag a colleague.
+
+---
+
+## 2. TONE AND PROFESSIONALISM
+
+The tone is professional and understated, which is good — it doesn't feel like bragging or overselling. However, it leans *too far* into neutral. It reads as a project log rather than a post from someone who is genuinely curious or excited about what they found. The authenticity is there, but the personality is muted. You clearly have interesting observations — let them breathe a little more.
+
+---
+
+## 3. CLARITY AND READABILITY
+
+**First two lines:** The message is clear but not compelling. We know *what* you did immediately, but not *why it matters*.
+
+**Sentence structure:** Sentences are well-constructed and concise. No issues here.
+
+**Formatting:** The post is one continuous block of paragraphs with no line breaks between them. On LinkedIn's mobile interface (where most people read), this will look dense and uninviting. Short paragraphs with white space between them are essential.
+
+---
+
+## 4. OVERALL SCORE
+
+**6.5 / 10** — A competent, honest portfolio showcase with solid substance, but it undersells interesting findings and lacks the structural and narrative elements that drive meaningful LinkedIn engagement.
+
+---
+
+## 5. SUGGESTED REWRITE
+
+---
+
+Childbirth dominates Canadian hospitalizations — and it's not even close.
+
+I recently built a Power BI dashboard using open data from the Canadian Institute for Health Information (CIHI), and that was one of the first things that jumped out.
+
+The goal was straightforward: take raw Excel data and turn it into something visual and meaningful.
+
+I used Python (pandas) to clean and transform the data, then built three dashboard views in Power BI:
+
+→ National hospitalization trends over the past five years
+→ Top inpatient diagnoses by province
+→ Newborn volumes across Canada
+
+A couple of things surprised me:
+
+Childbirth-related diagnoses lead inpatient hospitalizations nationally by a significant margin. And hospitalization rates climbed sharply coming out of the pandemic before levelling off in recent years.
+
+This project sits at the intersection of my analytics background and the data skills I've been actively building. It's one of several I'm working on — and I'm genuinely enjoying the process of finding stories inside public datasets.
+
+What publicly available datasets have you found surprisingly interesting to work with?
+
+🔧 Tools: Python (pandas) | Power BI
+📊 Data source: CIHI Open Data — cihi.ca
+
+---
+
+**Key changes made:**
+
+- **Led with the insight** instead of the portfolio update — this is what makes someone stop scrolling
+- **Added line breaks and spacing** for mobile readability
+- **Used arrow formatting** for the dashboard views to create visual scannability
+- **Separated the surprises** into their own section to give them more weight
+- **Replaced "More projects to come"** with a genuine conversation-starting question
+- **Added a touch of enthusiasm** ("genuinely enjoying") without overdoing it — preserving your understated voice
+- **Minor emoji use** on the tools/source lines for visual anchoring, kept minimal to match your tone
